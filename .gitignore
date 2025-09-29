@@ -1,0 +1,15 @@
+﻿
+node_modules/
+frontend/out/
+frontend/.next/
+backend/node_modules/
+backend/artifacts/
+backend/cache/
+backend/build-info/
+backend/fhevmTemp/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tsbuildinfo
